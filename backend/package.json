@@ -1,0 +1,30 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js start",
+    "dev": "nodemon index.js start",
+    "init": "node index.js init",
+    "add": "node index.js add",
+    "commit": "node index.js commit",
+    "push": "node index.js push",
+    "pull": "node index.js pull",
+    "revert": "node index.js revert",
+    "log": "node index.js log"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.55.0",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.18.3",
+    "jsonwebtoken": "^9.0.2",
+    "socket.io": "^4.8.1",
+    "uuid": "^11.1.0",
+    "yargs": "^18.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
